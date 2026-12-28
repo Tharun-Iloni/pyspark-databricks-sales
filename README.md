@@ -84,4 +84,4 @@ including the KPI 5 quarterly chart (Q1 6,600 · Q2 5,920 · Q3 910 · Q4 910).
 The AI/BI dashboard `pyspark_sales_kpi_dashboard` (header + 9 bar charts) was built in
 Databricks Free Edition and verified widget-by-widget against the ground truth in
 `output/EXPECTED_KPIS.md` on 2026-11-05/06. Screenshots of every verified widget are kept
-with the author's local project copy.
+in my local project copy.
